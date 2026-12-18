@@ -1,0 +1,182 @@
+[
+  {
+    "url": "/",
+    "type": "home",
+    "query": [
+      "Armatus",
+      "Armatus wiki",
+      "Armatus guide"
+    ]
+  },
+  {
+    "url": "/release-date-platforms-price/",
+    "type": "guide",
+    "section": "start",
+    "nav": "Release & Price",
+    "aliases": [
+      "release date",
+      "Game Pass"
+    ],
+    "query": [
+      "Armatus release date",
+      "Armatus price",
+      "Armatus Game Pass"
+    ]
+  },
+  {
+    "url": "/beginner-guide/",
+    "type": "guide",
+    "section": "start",
+    "nav": "Beginner Guide",
+    "query": [
+      "Armatus beginner guide",
+      "how to play Armatus"
+    ]
+  },
+  {
+    "url": "/updates/",
+    "type": "updates",
+    "section": "start",
+    "nav": "Updates",
+    "query": [
+      "Armatus updates",
+      "Armatus news"
+    ]
+  },
+  {
+    "url": "/links/",
+    "type": "links",
+    "section": "start",
+    "nav": "Official Links",
+    "query": [
+      "Armatus official links",
+      "Armatus Steam"
+    ]
+  },
+  {
+    "url": "/weapons/",
+    "type": "hub",
+    "section": "combat",
+    "nav": "Weapons & Scythe",
+    "aliases": [
+      "Scythe",
+      "Liberty"
+    ],
+    "query": [
+      "Armatus weapons",
+      "Armatus guns",
+      "Armatus scythe"
+    ]
+  },
+  {
+    "url": "/celestial-powers/",
+    "type": "hub",
+    "section": "combat",
+    "nav": "Celestial Powers",
+    "aliases": [
+      "Bastion",
+      "Divine Bolts",
+      "Blight Bomb",
+      "Glyphs"
+    ],
+    "query": [
+      "Armatus celestial powers",
+      "Armatus abilities",
+      "Armatus glyphs"
+    ]
+  },
+  {
+    "url": "/builds-and-synergies/",
+    "type": "guide",
+    "section": "combat",
+    "nav": "Builds & Synergies",
+    "query": [
+      "Armatus best builds",
+      "Armatus synergies"
+    ]
+  },
+  {
+    "url": "/progression-and-inscriptions/",
+    "type": "guide",
+    "section": "combat",
+    "nav": "Inscriptions & Runs",
+    "aliases": [
+      "Inscriptions"
+    ],
+    "query": [
+      "Armatus meta progression",
+      "Armatus inscriptions"
+    ]
+  },
+  {
+    "url": "/bosses/",
+    "type": "hub",
+    "section": "bosses",
+    "nav": "All Bosses",
+    "aliases": [
+      "Greater Demons"
+    ],
+    "query": [
+      "Armatus bosses",
+      "Armatus Greater Demons"
+    ]
+  },
+  {
+    "url": "/bosses/the-monument/",
+    "type": "entity",
+    "section": "bosses",
+    "nav": "The Monument",
+    "data": "bosses#the-monument",
+    "query": [
+      "Armatus The Monument",
+      "how to beat The Monument"
+    ]
+  },
+  {
+    "url": "/bosses/the-ghoul-and-the-surgeon/",
+    "type": "entity",
+    "section": "bosses",
+    "nav": "The Ghoul & The Surgeon",
+    "data": "bosses#the-ghoul-and-the-surgeon",
+    "query": [
+      "Armatus The Ghoul and The Surgeon",
+      "Armatus duo boss"
+    ]
+  },
+  {
+    "url": "/pc-requirements-and-steam-deck/",
+    "type": "guide",
+    "section": "tech",
+    "nav": "PC Specs & Deck",
+    "aliases": [
+      "Steam Deck",
+      "DLSS 4.5"
+    ],
+    "query": [
+      "Armatus system requirements",
+      "Armatus Steam Deck",
+      "Armatus PC specs"
+    ]
+  },
+  {
+    "url": "/faq/",
+    "type": "guide",
+    "section": "tech",
+    "nav": "FAQ",
+    "query": [
+      "Armatus FAQ",
+      "is Armatus co-op",
+      "Armatus demo"
+    ]
+  },
+  {
+    "url": "/privacy/",
+    "type": "legal",
+    "nav": "Privacy"
+  },
+  {
+    "url": "/terms/",
+    "type": "legal",
+    "nav": "Terms"
+  }
+]

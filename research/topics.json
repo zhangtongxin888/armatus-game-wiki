@@ -1,0 +1,83 @@
+[
+  {
+    "category": "Launch",
+    "topic": "Release Date",
+    "url": "/release-date-platforms-price/"
+  },
+  {
+    "category": "Launch",
+    "topic": "Price & Game Pass",
+    "url": "/release-date-platforms-price/"
+  },
+  {
+    "category": "Launch",
+    "topic": "Platforms & Switch 2 Cartridge",
+    "url": "/release-date-platforms-price/"
+  },
+  {
+    "category": "Gameplay",
+    "topic": "Beginner Combat Loop",
+    "url": "/beginner-guide/"
+  },
+  {
+    "category": "Combat",
+    "topic": "Weapons & Scythe",
+    "url": "/weapons/"
+  },
+  {
+    "category": "Combat",
+    "topic": "Celestial Powers & Glyphs",
+    "url": "/celestial-powers/"
+  },
+  {
+    "category": "Combat",
+    "topic": "Builds & Synergies",
+    "url": "/builds-and-synergies/"
+  },
+  {
+    "category": "Progression",
+    "topic": "Inscriptions & Pacts",
+    "url": "/progression-and-inscriptions/"
+  },
+  {
+    "category": "Bosses",
+    "topic": "Greater Demons Overview",
+    "url": "/bosses/"
+  },
+  {
+    "category": "Bosses",
+    "topic": "The Monument Boss",
+    "url": "/bosses/the-monument/"
+  },
+  {
+    "category": "Bosses",
+    "topic": "The Ghoul & The Surgeon Boss",
+    "url": "/bosses/the-ghoul-and-the-surgeon/"
+  },
+  {
+    "category": "Tech",
+    "topic": "PC Specs & Steam Deck",
+    "url": "/pc-requirements-and-steam-deck/"
+  },
+  {
+    "category": "Info",
+    "topic": "FAQ (Co-op, Demo, Languages)",
+    "url": "/faq/"
+  },
+  {
+    "category": "Info",
+    "topic": "Official Updates",
+    "url": "/updates/"
+  },
+  {
+    "category": "Info",
+    "topic": "Official Links",
+    "url": "/links/"
+  },
+  {
+    "category": "Bosses",
+    "topic": "Unnamed Release Trailer Boss",
+    "url": null,
+    "reason": "Not officially named or detailed before Jan 7, 2027 launch"
+  }
+]

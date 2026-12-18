@@ -1,0 +1,19 @@
+{
+  "appid": 3660710,
+  "name": "Armatus",
+  "developer": "Counterplay Games Inc",
+  "publisher": "Fictions",
+  "release_date": "2027-01-07",
+  "digital_price_usd": 29.99,
+  "platforms": [
+    "PC (Steam, Epic Games Store, Microsoft Store)",
+    "PlayStation 5",
+    "Xbox Series X|S",
+    "Nintendo Switch 2"
+  ],
+  "game_pass_day_one": true,
+  "players": "Single-player",
+  "esrb": "Teen (Blood and Violence)",
+  "steam_url": "https://store.steampowered.com/app/3660710/Armatus/",
+  "checked": "2026-12-17"
+}

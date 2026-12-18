@@ -1,0 +1,28 @@
+{
+  "domain": "armatus-game.wiki",
+  "game": "Armatus",
+  "platform": "Steam",
+  "appid": 3660710,
+  "template": "D 攻略中心",
+  "theme": "ink",
+  "skill_version": "game-wiki-site-builder 0.2.0",
+  "launch_flow_version": "上站流程 1.0.0",
+  "started_at": "2026-12-17T19:20:00-05:00",
+  "stages": [
+    {
+      "stage": "0-admit-and-1-intent",
+      "status": "done",
+      "notes": "Steam appid 3660710 verified; release Jan 7, 2027; 14 intents mapped"
+    },
+    {
+      "stage": "2-collect",
+      "status": "done",
+      "notes": "Steam Store API, 6 official Steam announcements, Gematsu, GamingTrend, GamerFuzion; 7 official Steam images"
+    },
+    {
+      "stage": "3-matrix-and-4-build",
+      "status": "done",
+      "notes": "14 content/home pages + 2 legal pages, zero fabrication"
+    }
+  ]
+}

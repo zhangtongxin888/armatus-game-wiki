@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "label": "Armatus on Steam (AppID 3660710)",
+      "url": "https://store.steampowered.com/app/3660710/Armatus/",
+      "note": "Official Steam store page, specs, and announcements.",
+      "official": true
+    },
+    {
+      "label": "Steam Launch Trailer & PC Feature List",
+      "url": "https://store.steampowered.com/news/app/3660710",
+      "note": "Official Steam Community news hub from Counterplay Games & Fictions.",
+      "official": true
+    },
+    {
+      "label": "Gematsu Release Date Coverage",
+      "url": "https://www.gematsu.com/2026/08/armatus-launches-january-7-2027",
+      "note": "Press release summary for the January 7, 2027 launch.",
+      "official": false
+    },
+    {
+      "label": "GamingTrend Summer Game Fest Preview",
+      "url": "https://gamingtrend.com/previews/armatus-hands-on-from-summer-game-fest/",
+      "note": "Hands-on impressions of combat, inscriptions, and Switch 2 performance.",
+      "official": false
+    }
+  ]
+}

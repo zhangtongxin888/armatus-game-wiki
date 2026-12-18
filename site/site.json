@@ -1,0 +1,111 @@
+{
+  "name": "Armatus Wiki",
+  "game": "Armatus",
+  "platform": "Steam",
+  "base_url": "https://armatus-game.wiki",
+  "lang": "en",
+  "updated": "2026-12-17",
+  "tagline": "Independent guide to Counterplay Games' third-person roguelite shooter: weapons, celestial powers, Greater Demon bosses, builds, and PC/Steam Deck specs.",
+  "theme": {
+    "preset": "ink",
+    "colors": {
+      "accent": "#0078f0",
+      "accent_ink": "#ffffff",
+      "accent2": "#974b32",
+      "link": "#2e96ff"
+    },
+    "fonts": {
+      "display": "cinzel",
+      "body": "inter"
+    }
+  },
+  "logo": "assets/steam/header.jpg",
+  "hero": {
+    "image": "assets/steam/ss-1.jpg",
+    "image_alt": "Armatus third-person roguelite shooter combat in demon-infested ruins of Paris",
+    "layout": "overlay",
+    "quote": "Scythe, firearms, and celestial powers across the demon-infested ruins of Paris.",
+    "badges": [
+      {
+        "label": "Launch",
+        "value": "Jan 7, 2027"
+      },
+      {
+        "label": "Price",
+        "value": "$29.99 / Game Pass"
+      },
+      {
+        "auto": "pages"
+      },
+      {
+        "auto": "updated"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Release & Platforms",
+        "url": "/release-date-platforms-price/"
+      },
+      {
+        "label": "Weapons & Scythe",
+        "url": "/weapons/"
+      },
+      {
+        "label": "Celestial Powers",
+        "url": "/celestial-powers/"
+      },
+      {
+        "label": "PC Specs & Deck",
+        "url": "/pc-requirements-and-steam-deck/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "start",
+      "label": "Start Here",
+      "blurb": "Release date, platforms, beginner combat loop, official updates, and links.",
+      "image": "assets/steam/ss-2.jpg"
+    },
+    {
+      "id": "combat",
+      "label": "Weapons & Builds",
+      "blurb": "Firearms, Scythe melee, Celestial Powers, Glyphs, and Inscriptions.",
+      "image": "assets/steam/ss-3.jpg"
+    },
+    {
+      "id": "bosses",
+      "label": "Greater Demons",
+      "blurb": "Confirmed boss fights including The Monument and The Ghoul & The Surgeon.",
+      "image": "assets/steam/ss-4.jpg"
+    },
+    {
+      "id": "tech",
+      "label": "Specs & FAQ",
+      "blurb": "PC system requirements, DLSS 4.5 / FSR 4 features, Steam Deck, and FAQ.",
+      "image": "assets/steam/ss-5.jpg"
+    }
+  ],
+  "home": {
+    "popular": [
+      "/release-date-platforms-price/",
+      "/beginner-guide/",
+      "/weapons/",
+      "/celestial-powers/",
+      "/builds-and-synergies/",
+      "/bosses/",
+      "/bosses/the-ghoul-and-the-surgeon/",
+      "/pc-requirements-and-steam-deck/",
+      "/progression-and-inscriptions/",
+      "/faq/"
+    ]
+  },
+  "autolink": {
+    "enabled": true,
+    "max": 8,
+    "exclude": [
+      "Paris",
+      "Steam"
+    ]
+  }
+}

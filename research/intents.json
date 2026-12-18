@@ -1,0 +1,91 @@
+{
+  "game": "Armatus",
+  "appid": 3660710,
+  "collected": "2026-12-17",
+  "intents": [
+    {
+      "query": "Armatus release date",
+      "type": "status",
+      "source": "Steam Store & Gematsu",
+      "priority": "high"
+    },
+    {
+      "query": "Armatus price and Game Pass",
+      "type": "purchase",
+      "source": "Steam Announcement & Xbox Wire",
+      "priority": "high"
+    },
+    {
+      "query": "Armatus platforms PS5 Xbox Switch 2 PC",
+      "type": "purchase",
+      "source": "Steam Announcement & Gematsu",
+      "priority": "high"
+    },
+    {
+      "query": "Armatus PC system requirements",
+      "type": "purchase",
+      "source": "Steam Announcement 2026-11-17",
+      "priority": "high"
+    },
+    {
+      "query": "Armatus Steam Deck playable",
+      "type": "purchase",
+      "source": "Steam Announcement 2026-12-17",
+      "priority": "high"
+    },
+    {
+      "query": "Armatus weapons and scythe guide",
+      "type": "lookup",
+      "source": "Steam Store & Previews",
+      "priority": "high"
+    },
+    {
+      "query": "Armatus celestial powers and glyphs",
+      "type": "lookup",
+      "source": "Gameplay Video & Previews",
+      "priority": "high"
+    },
+    {
+      "query": "Armatus best builds and synergies",
+      "type": "howto",
+      "source": "GamingTrend & Gameplay Video",
+      "priority": "high"
+    },
+    {
+      "query": "Armatus bosses Greater Demons",
+      "type": "progress",
+      "source": "Steam Announcement 2026-11-10 & IGN",
+      "priority": "high"
+    },
+    {
+      "query": "Armatus The Ghoul and The Surgeon boss",
+      "type": "progress",
+      "source": "Steam Announcement 2026-11-10",
+      "priority": "medium"
+    },
+    {
+      "query": "Armatus The Monument boss",
+      "type": "progress",
+      "source": "Next Fest Demo & Previews",
+      "priority": "medium"
+    },
+    {
+      "query": "Armatus co-op or single player",
+      "type": "status",
+      "source": "Steam Store & IGN",
+      "priority": "high"
+    },
+    {
+      "query": "Armatus demo download",
+      "type": "status",
+      "source": "Steam Announcement",
+      "priority": "medium"
+    },
+    {
+      "query": "Armatus inscriptions meta progression",
+      "type": "howto",
+      "source": "Xbox Wire & GamingTrend",
+      "priority": "medium"
+    }
+  ]
+}

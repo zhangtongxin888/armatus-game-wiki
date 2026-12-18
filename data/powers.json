@@ -1,0 +1,133 @@
+{
+  "kind": "powers",
+  "label": "Celestial Powers & Glyphs",
+  "checked": "2026-12-17",
+  "columns": [
+    {
+      "key": "category",
+      "label": "Category"
+    },
+    {
+      "key": "effect",
+      "label": "Confirmed Effect"
+    },
+    {
+      "key": "synergy",
+      "label": "Build Role"
+    }
+  ],
+  "items": [
+    {
+      "id": "bastion",
+      "name": "Bastion",
+      "category": "Starting Active Ability",
+      "effect": "Deploys a protective barrier that blocks incoming enemy attacks.",
+      "synergy": "Safe firing position for rifles/SMGs and breathing room during boss phases.",
+      "sources": [
+        {
+          "url": "https://www.gamerfuzion.com/armatus-10-things-to-know-before-launch-price-game-pass-single-player-switch-2/",
+          "seen": "2026-12-17",
+          "status": "转述"
+        }
+      ]
+    },
+    {
+      "id": "meteor-slam",
+      "name": "Meteor Slam",
+      "category": "Celestial Ability",
+      "effect": "High-impact offensive slam selectable from ability portals.",
+      "synergy": "Close-quarters burst paired with Scythe and Shotgun builds.",
+      "sources": [
+        {
+          "url": "https://www.gamerfuzion.com/armatus-10-things-to-know-before-launch-price-game-pass-single-player-switch-2/",
+          "seen": "2026-12-17",
+          "status": "转述"
+        }
+      ]
+    },
+    {
+      "id": "astrum-armor",
+      "name": "Astrum Armor",
+      "category": "Celestial Ability",
+      "effect": "Defensive celestial ability offered via ability portals.",
+      "synergy": "Durability layer for aggressive melee or high-risk pact rooms.",
+      "sources": [
+        {
+          "url": "https://www.gamerfuzion.com/armatus-10-things-to-know-before-launch-price-game-pass-single-player-switch-2/",
+          "seen": "2026-12-17",
+          "status": "转述"
+        }
+      ]
+    },
+    {
+      "id": "blight-bomb",
+      "name": "Blight Bomb",
+      "category": "Celestial Ability",
+      "effect": "Inflicts blight on enemies in an area; modifiable with glyphs.",
+      "synergy": "Chain crowd clear when paired with the Bloat Bombs glyph.",
+      "sources": [
+        {
+          "url": "https://www.gamerfuzion.com/armatus-10-things-to-know-before-launch-price-game-pass-single-player-switch-2/",
+          "seen": "2026-12-17",
+          "status": "转述"
+        }
+      ]
+    },
+    {
+      "id": "bloat-bombs",
+      "name": "Bloat Bombs",
+      "category": "Glyph Modifier",
+      "effect": "Causes blighted enemies to explode when they die.",
+      "synergy": "Core follow-up glyph for Blight Bomb room-clearing builds.",
+      "sources": [
+        {
+          "url": "https://www.gamerfuzion.com/armatus-10-things-to-know-before-launch-price-game-pass-single-player-switch-2/",
+          "seen": "2026-12-17",
+          "status": "转述"
+        }
+      ]
+    },
+    {
+      "id": "divine-bolts",
+      "name": "Divine Bolts",
+      "category": "Passive Enhancement",
+      "effect": "Launches homing celestial projectiles whenever you fire your gun.",
+      "synergy": "Top ranged synergy for high-rate-of-fire SMGs and Assault Rifles.",
+      "sources": [
+        {
+          "url": "https://gamingtrend.com/previews/armatus-hands-on-from-summer-game-fest/",
+          "seen": "2026-12-17",
+          "status": "转述"
+        }
+      ]
+    },
+    {
+      "id": "blademaster",
+      "name": "Blademaster",
+      "category": "Melee Upgrade",
+      "effect": "Transforms the Scythe heavy attack into a three-hit combo.",
+      "synergy": "Anchor upgrade for offense-first melee Scythe builds.",
+      "sources": [
+        {
+          "url": "https://gamingtrend.com/previews/armatus-hands-on-from-summer-game-fest/",
+          "seen": "2026-12-17",
+          "status": "转述"
+        }
+      ]
+    },
+    {
+      "id": "holy-fire-and-slow-time",
+      "name": "Holy Fire & Slow Time",
+      "category": "Teased Celestial Powers",
+      "effect": "Official Steam store page highlights holy fire and slowing time among build tools.",
+      "synergy": "Crowd control and burst windows against aggressive Greater Demons.",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/3660710/Armatus/",
+          "seen": "2026-12-17",
+          "status": "已确认"
+        }
+      ]
+    }
+  ]
+}

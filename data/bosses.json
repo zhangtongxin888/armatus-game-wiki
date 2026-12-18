@@ -1,0 +1,49 @@
+{
+  "kind": "bosses",
+  "label": "Greater Demons (Bosses)",
+  "checked": "2026-12-17",
+  "columns": [
+    {
+      "key": "encounter_type",
+      "label": "Encounter"
+    },
+    {
+      "key": "biome",
+      "label": "Area / Progression"
+    },
+    {
+      "key": "threat_profile",
+      "label": "Combat Profile"
+    }
+  ],
+  "items": [
+    {
+      "id": "the-monument",
+      "name": "The Monument",
+      "encounter_type": "Single Greater Demon",
+      "biome": "End of First Area (leads to Gothic District)",
+      "threat_profile": "First major boss test (featured as the Steam Next Fest demo finale).",
+      "sources": [
+        {
+          "url": "https://www.gamerfuzion.com/armatus-10-things-to-know-before-launch-price-game-pass-single-player-switch-2/",
+          "seen": "2026-12-17",
+          "status": "转述"
+        }
+      ]
+    },
+    {
+      "id": "the-ghoul-and-the-surgeon",
+      "name": "The Ghoul & The Surgeon",
+      "encounter_type": "Dual Greater Demon Boss Fight",
+      "biome": "Post-demo progression along the Scoured Path",
+      "threat_profile": "Split-role duo: The Surgeon is nimble and attacks from range before closing in; The Ghoul is slower with heavy strength and durability.",
+      "sources": [
+        {
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643360630",
+          "seen": "2026-12-17",
+          "status": "已确认"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "kind": "weapons",
+  "label": "Weapons",
+  "checked": "2026-12-17",
+  "columns": [
+    {
+      "key": "slot",
+      "label": "Slot"
+    },
+    {
+      "key": "archetype",
+      "label": "Type"
+    },
+    {
+      "key": "role",
+      "label": "Combat Role"
+    },
+    {
+      "key": "notes_public",
+      "label": "Confirmed Details"
+    }
+  ],
+  "items": [
+    {
+      "id": "scythe",
+      "name": "Scythe",
+      "slot": "Melee (Always Equipped)",
+      "archetype": "Melee Weapon",
+      "role": "Close-range stagger and cleave",
+      "notes_public": "Carried on every run alongside one firearm; heavy attack on a short cooldown; upgrades like Blademaster turn it into a 3-hit combo.",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/3660710/Armatus/",
+          "seen": "2026-12-17",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "assault-rifle",
+      "name": "Assault Rifle (e.g., Liberty)",
+      "slot": "Primary Firearm (1 per run)",
+      "archetype": "Automatic Rifle",
+      "role": "Mid-range sustained fire",
+      "notes_public": "Next Fest starter archetype; gameplay video showed a Tier 4 Liberty with added firearm damage, zero recoil, and Razing Barrage alt-fire.",
+      "sources": [
+        {
+          "url": "https://www.gamerfuzion.com/armatus-10-things-to-know-before-launch-price-game-pass-single-player-switch-2/",
+          "seen": "2026-12-17",
+          "status": "转述"
+        }
+      ]
+    },
+    {
+      "id": "smg",
+      "name": "Submachine Gun (SMG)",
+      "slot": "Primary Firearm (1 per run)",
+      "archetype": "Rapid-Fire SMG",
+      "role": "Aggressive close-to-mid skirmishing",
+      "notes_public": "Highlighted on the official Steam page and Next Fest demo starter lineup; rolls random alt-fire mods per weapon drop.",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/3660710/Armatus/",
+          "seen": "2026-12-17",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "shotgun",
+      "name": "Shotgun",
+      "slot": "Primary Firearm (1 per run)",
+      "archetype": "Close-Quarters Scattergun",
+      "role": "High burst damage at short range",
+      "notes_public": "Confirmed on the official Steam page and Next Fest starter lineup; pairs naturally with Scythe melee and barrier play.",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/3660710/Armatus/",
+          "seen": "2026-12-17",
+          "status": "已确认"
+        }
+      ]
+    },
+    {
+      "id": "single-shot-rifle",
+      "name": "Single-Shot Rifle",
+      "slot": "Primary Firearm (1 per run)",
+      "archetype": "Precision Rifle",
+      "role": "High-accuracy ranged shots",
+      "notes_public": "Part of the four starter firearm archetypes in the Next Fest demo; benefits strongly from precision-oriented passives.",
+      "sources": [
+        {
+          "url": "https://www.gamerfuzion.com/armatus-10-things-to-know-before-launch-price-game-pass-single-player-switch-2/",
+          "seen": "2026-12-17",
+          "status": "转述"
+        }
+      ]
+    }
+  ]
+}
